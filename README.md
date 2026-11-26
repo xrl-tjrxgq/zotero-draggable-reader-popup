@@ -34,6 +34,7 @@
 
 - 支持 **Zotero 10.0.x**。
 - 已在 Windows 上的 Zotero 10.0.8 验证；macOS / Linux 尚未完整验收。
+- 经测试，与Translate for Zotero，Deepseek Copliot等插件兼容
 
 ## 隐私
 
