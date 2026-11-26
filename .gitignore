@@ -1,0 +1,6 @@
+*.xpi
+_diag*
+PUBLISH.md
+ISSUE.md
+.DS_Store
+Thumbs.db
