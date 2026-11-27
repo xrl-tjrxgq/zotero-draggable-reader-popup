@@ -1,5 +1,5 @@
 # 阅读弹窗拖拽（Draggable Reader Popup）
-
+[![Zotero 中文社区 · 已收录](https://zotero-chinese.com/badges/listed.svg)](https://zotero-chinese.com/plugins/)
 让 Zotero 阅读器里的浮窗可以拖拽移动，选中文字时不再挡住正文。
 
 <!--
