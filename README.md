@@ -32,8 +32,8 @@
 
 ## 兼容性
 
-- 支持 **Zotero 10.0.x**。
-- 已在 Windows 上的 Zotero 10.0.8 验证；macOS / Linux 尚未完整验收。
+- 支持 **Zotero 10.0.x 与 11.0.x**。
+- 已在 Windows 上的 Zotero 10.0.8 验证；Zotero 11.0 基于其阅读器实现完成适配，macOS / Linux 尚未完整验收。
 - 经测试，与Translate for Zotero，Deepseek Copliot等插件兼容
 
 ## 隐私

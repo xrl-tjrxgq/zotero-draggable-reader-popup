@@ -1,5 +1,5 @@
 /**
- * Draggable Reader Popup - Zotero 10 (and 7+) plugin.
+ * Draggable Reader Popup - Zotero 10/11 reader plugin.
  *
  * Adds a grip bar to reader popups and keeps them draggable. Positions are
  * remembered per reader tab and per popup type; double-clicking the grip
